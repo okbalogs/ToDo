@@ -16,9 +16,8 @@ A simple and responsive To-Do List application built using **HTML**, **CSS**, an
 
 ## 💻 Live Demo
 
-[🔗 View Live](https://your-live-demo-link.com)
+[🔗 View Live](https://focus-tasks1.netlify.app)
 
-*(Replace with your GitHub Pages / Netlify / Vercel link)*
 
 ---
 
