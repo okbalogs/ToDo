@@ -36,14 +36,14 @@ function drawTimestamp(
   ctx.drawImage(img, 0, 0, W, H);
 
   const scale = Math.max(W, H) / 1000;
-  const fontSize = Math.round(28 * scale);
-  const lineHeight = fontSize * 1.4;
-  const pad = Math.round(20 * scale);
+  const fontSize = Math.round(26 * scale);
+  const lineHeight = fontSize * 1.3;
+  const pad = Math.round(18 * scale);
 
-  ctx.font = `bold ${fontSize}px "Helvetica Neue", Arial, sans-serif`;
+  ctx.font = `${fontSize}px "Helvetica Neue", Arial, sans-serif`;
   ctx.fillStyle = settings.color;
-  ctx.shadowColor = "rgba(0,0,0,0.6)";
-  ctx.shadowBlur = Math.round(4 * scale);
+  ctx.shadowColor = "transparent";
+  ctx.shadowBlur = 0;
   ctx.textBaseline = "top";
 
   const { dateLine } = formatDatetime(settings.datetime);
